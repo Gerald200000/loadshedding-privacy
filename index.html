@@ -102,14 +102,15 @@
     <div class="app">Load Shedding · Keep the Lights On</div>
     <h1>Privacy Policy</h1>
     <div class="platforms">For Android (Google Play) and iPhone &amp; iPad (Apple App Store)</div>
-    <div class="updated">Last updated: 16 December 2026</div>
+    <div class="updated">Last updated: 27 December 2026</div>
   </header>
 
   <div class="card">
     <div class="summary">
       <strong>In short:</strong> Load Shedding has no accounts and we do not collect your name, email or
-      other personal details. Your game progress stays on your device. The app shows ads from Google AdMob,
-      and Google may collect device information to show and measure those ads. You can limit this with the
+      other personal details. Your saved game stays on your device. The app shows ads from Google AdMob,
+      and Google may collect device information to show and measure those ads. On iPhone and iPad, Google Analytics
+      for Firebase also collects information about installs and how the game is played. You can limit this with the
       consent form, Apple's "Ask App Not to Track" option on iPhone and iPad, and your device settings.
     </div>
 
@@ -150,9 +151,9 @@
     </p>
     <p>
       Load Shedding has <strong>no user accounts</strong>, does not ask for your name, email address or any other
-      contact details, and we do not run any servers that receive information about you. Your game progress is
-      stored only on your own device. The only information that leaves your device is collected by the
-      advertising service, the connection check and the app stores described below.
+      contact details, and we do not run any servers that receive information about you. Your saved game is
+      stored only on your own device. The only information that leaves your device is collected by the advertising
+      service, the analytics service (iPhone and iPad only), the connection check and the app stores described below.
     </p>
     <p>
       This policy is written to meet the requirements of the <strong>General Data Protection Regulation
@@ -167,13 +168,14 @@
       <thead><tr><th>Question</th><th>Answer</th></tr></thead>
       <tbody>
         <tr><td>Do I need an account?</td><td>No. There is no sign-in of any kind.</td></tr>
-        <tr><td>Where is my game progress saved?</td><td>Only on your device. We never receive it.</td></tr>
-        <tr><td>Does the app show ads?</td><td>Yes: a banner while you play, occasional full-screen ads between levels, and optional reward videos, all served by Google AdMob.</td></tr>
+        <tr><td>Where is my game progress saved?</td><td>Only on your device. On iPhone and iPad, some game events, such as finishing a level, are also sent to Google's analytics service. See section 4.4.</td></tr>
+        <tr><td>Does the app show ads?</td><td>Yes: occasional full-screen ads between levels, optional reward videos and, on Android only, a banner while you play, all served by Google AdMob.</td></tr>
         <tr><td>What does the ad service collect?</td><td>A device advertising identifier, approximate location (from your IP address), device and app information, ad interaction data and diagnostic data. See section 4.3.</td></tr>
+        <tr><td>Does the app use analytics?</td><td>On iPhone and iPad, yes: Google Analytics for Firebase, to measure installs and how the game is played. On Android, no. See section 4.4.</td></tr>
         <tr><td>Can I say no to personalised ads?</td><td>Yes: through the consent form (where required by law), the tracking prompt on iPhone and iPad, and your device settings. Ads are still shown, but they are not personalised.</td></tr>
         <tr><td>Do you sell my personal information?</td><td>No.</td></tr>
         <tr><td>Does the app use my precise location, camera, microphone, contacts or photos?</td><td>No.</td></tr>
-        <tr><td>Does the app send notifications?</td><td>No.</td></tr>
+        <tr><td>Does the app send notifications?</td><td>On iPhone and iPad, a daily reminder made on your own device, only if you allow it (section 4.5). On Android, no.</td></tr>
       </tbody>
     </table>
 
@@ -201,8 +203,9 @@
     <h3>4.2 Information stored only on your device</h3>
     <p>
       To save your game, the app stores the following <strong>only on your device</strong>, using your operating
-      system's standard private app storage (SharedPreferences on Android, UserDefaults on iPhone and iPad). It is
-      never sent to us or to anyone else:
+      system's standard private app storage (SharedPreferences on Android, UserDefaults on iPhone and iPad). Your saved
+      game is never sent to us or to anyone else. On iPhone and iPad, some game events are also reported to an
+      analytics service, as described in section 4.4:
     </p>
     <ul>
       <li>the levels you have reached, your stars and your coins;</li>
@@ -264,9 +267,36 @@
         </tr>
       </tbody>
     </table>
+    <h3>4.4 Analytics (iPhone and iPad only)</h3>
+    <p>From version 1.0.9, the iPhone and iPad version of Load Shedding uses <strong>Google Analytics for Firebase</strong>, a service that Google LLC runs for us. We use it to count installs, to measure whether our own advertisements for Load Shedding lead people to install and play it, and to understand how the game is played so that we can improve it. <strong>The Android version does not use it.</strong></p>
+    <p>It may collect:</p>
+    <ul>
+      <li><strong>game events:</strong> finishing a level (with its number), reaching levels 5, 10 and 25, and watching a reward video or a bonus chest ad;</li>
+      <li><strong>automatic events:</strong> the first time the app is opened, sessions and how long the app is used, app screens shown, updates of the app or of iOS, app errors, and activity on the ads in the app (such as an ad being shown or tapped);</li>
+      <li><strong>identifiers:</strong> a random identifier that Firebase creates for this installation of the app, Apple's Identifier for Vendors (IDFV) and, only if you tap “Allow” in Apple's tracking prompt, the Identifier for Advertisers (IDFA);</li>
+      <li><strong>device and app information,</strong> such as the device model, iOS version, language and app version;</li>
+      <li><strong>approximate location,</strong> such as your country or city, estimated from your IP address. It does not use GPS.</li>
+    </ul>
+    <h4>When analytics is on or off</h4>
+    <ul>
+      <li><strong>Where Google's consent form applies under European privacy law</strong> (the European Economic Area, the United Kingdom and Switzerland), analytics starts only if you agree in the form to information being stored and read on your device, and to Google as a partner. If you do not agree, analytics does not start and nothing is collected by it. You can change your choice later with the <strong>privacy</strong> (padlock) button at the top of the main menu. If you withdraw your agreement there, analytics stops and the identifier Firebase created is reset.</li>
+      <li><strong>Everywhere else,</strong> analytics starts once Apple's tracking prompt has been dealt with. Choosing “Ask App Not to Track” keeps the IDFA from being used, but it does not switch analytics off. There is no separate analytics switch in the app; deleting the app stops all collection.</li>
+    </ul>
+    <h4>What happens to this information</h4>
+    <ul>
+      <li>We see it as reports and statistics. It does not include your name or contact details, because the app never has them, and we do not try to find out who you are.</li>
+      <li>We may share events, such as an install or a level reached, with <strong>Google Ads</strong>, so that we can see which of our own advertisements work. We do not sell this information.</li>
+      <li>Google Analytics keeps information about individual installations and events for up to 14 months. Combined statistics may be kept for longer. Information shared with Google Ads is kept under Google's own policies.</li>
+    </ul>
+    <p>Learn more in <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a>.</p>
+    <p>The game engine's own optional analytics and crash-reporting services are switched off on all devices.</p>
+
+    <h3>4.5 Daily reminder (iPhone and iPad only)</h3>
     <p>
-      Load Shedding does not use any analytics service of its own, and the game engine's optional analytics and
-      crash-reporting services are switched off.
+      If you allow notifications when your iPhone or iPad asks, the app sets a daily reminder for 6 PM your local
+      time, up to 30 days ahead. The reminders are created and kept on your device. No push-notification server is
+      used, and nothing is sent to us or to anyone else for them. You can turn them off at any time in
+      <em>Settings &rarr; Notifications &rarr; Load Shedding</em>. The Android version does not send reminders.
     </p>
 
     <h2 id="ads">5. Advertising (Google AdMob)</h2>
@@ -275,7 +305,8 @@
       The app shows:
     </p>
     <ul>
-      <li>a <strong>banner ad</strong> at the bottom of the screen while you play a level;</li>
+      <li>on Android only, a <strong>banner ad</strong> at the bottom of the screen while you play a level (the iPhone and
+        iPad version has no banner ads);</li>
       <li>occasional <strong>full-screen ads between levels</strong>, never during a level, and not more often than
         every few levels;</li>
       <li>optional <strong>reward videos</strong> that you choose to watch, for example for a hint, a power-up, extra
@@ -303,7 +334,8 @@
       consent form is required where you live (for example in the European Economic Area, the United Kingdom,
       Switzerland and some US states). If it is, the form is shown before any ads are requested, and you can
       accept, reject or choose which purposes and partners to allow. If you do not consent, ads may still be shown,
-      but they will not be personalised.
+      but they will not be personalised. On iPhone and iPad, your answer also decides whether analytics is used, as
+      explained in section 4.4.
     </p>
     <p>
       Where the law requires it, you can change your choice at any time with the <strong>privacy</strong> (padlock)
@@ -334,9 +366,11 @@
     </p>
     <ul>
       <li>If you tap <strong>Allow</strong>, Google AdMob may use your device's advertising identifier (IDFA) to show
-        personalised ads.</li>
-      <li>If you tap <strong>Ask App Not to Track</strong>, the advertising identifier is not available to the app or
-        to AdMob, and you see non-personalised ads. The game works exactly the same either way.</li>
+        personalised ads, and Google Analytics for Firebase may use it to measure which advertisement led you to
+        install Load Shedding.</li>
+      <li>If you tap <strong>Ask App Not to Track</strong>, the advertising identifier is not available to the app,
+        to AdMob or to Firebase, and you see non-personalised ads. Analytics without that identifier is described in
+        section 4.4. The game works exactly the same either way.</li>
     </ul>
     <p>You can change your answer at any time in Settings &rarr; Privacy &amp; Security &rarr; Tracking.</p>
 
@@ -378,8 +412,8 @@
 
     <h2 id="how-we-use">11. How we use information</h2>
     <p>
-      We do not collect personal information ourselves, so we do not use your personal information for any
-      purpose. The game data on your device is used only to save your progress, coins, stars and streak, to limit
+      On iPhone and iPad, we use the analytics information in section 4.4 to improve the game and to measure our own
+      advertising. The game data on your device is used only to save your progress, coins, stars and streak, to limit
       the daily free coins and spins, and to remember your settings and which tips you have seen.
     </p>
     <p>
@@ -392,18 +426,18 @@
     <p>
       We do <strong>not</strong> sell, rent or trade personal information, and we do not share it with anyone for
       their own marketing. The only data that leaves your device goes directly from your device to Google (AdMob,
-      the User Messaging Platform, the connection check and, on Android, Google Play) and to Apple (on iPhone and
+      Google Analytics for Firebase on iPhone and iPad, the User Messaging Platform, the connection check and, on Android, Google Play) and to Apple (on iPhone and
       iPad), as described in this policy. Google may share information with its advertising partners according to
       its own policies and your consent choices.
     </p>
     <div class="note">
-      We have no access to the data that Google or Apple collect on your device. We cannot identify you, and we
-      cannot retrieve or delete data that Google or Apple have collected.
+      We see advertising and analytics information as reports and statistics, and we cannot identify you from them.
+      We cannot retrieve or delete data that Google or Apple have collected for their own services.
     </div>
-    <p>We may disclose information if the law requires it, but because we hold no personal information about our players, we would normally have nothing to disclose.</p>
+    <p>On iPhone and iPad we may share analytics events with Google Ads to measure our own advertisements, as described in section 4.4. We may disclose information if the law requires it, but the reports available to us do not tell us who you are.</p>
 
     <h2 id="data-retention">13. Data retention and deletion</h2>
-    <p>All game data stays on your device. It:</p>
+    <p>Your saved game stays on your device. It:</p>
     <ul>
       <li>remains on your device for as long as the app is installed;</li>
       <li>is permanently deleted when you uninstall the app;</li>
@@ -412,7 +446,10 @@
       <li>is never uploaded to any server of ours (we have none).</li>
     </ul>
     <p>
-      There is no account to delete. Data collected by Google is kept according to
+      There is no account to delete. On iPhone and iPad, Google Analytics keeps information about individual
+      installations and events for up to 14 months (section 4.4), and deleting the app stops all further collection.
+      Because we cannot tell which records belong to you, we normally cannot find or delete the records of one
+      person, but you can contact us and we will help where we can. Other data collected by Google is kept according to
       <a href="https://policies.google.com/technologies/retention" target="_blank" rel="noopener">Google's retention policies</a>,
       and you can reset or delete your advertising identifier at any time (section 6.2). An Android “Remove Ads”
       purchase stays linked to your Google account by Google so that it can be restored.
@@ -420,10 +457,9 @@
 
     <h2 id="security">14. Security</h2>
     <p>
-      Because the app does not collect personal information or send it to any server we run, the risk of a data
+      Because the app does not ask for your name or contact details and we do not run any servers, the risk of a data
       breach involving your personal information is minimal. Game data on your device is protected by the
-      operating system's app sandbox on both Android and iOS. The advertising services and the connection check
-      use encrypted connections (HTTPS). No method of storage or transmission is completely secure, so we
+      operating system's app sandbox on both Android and iOS. The advertising and analytics services and the connection check use encrypted connections (HTTPS). No method of storage or transmission is completely secure, so we
       recommend keeping your device's software up to date.
     </p>
 
@@ -434,7 +470,9 @@
     </p>
     <h3>15.1 Legal basis</h3>
     <p>
-      We do not process your personal data ourselves. Google AdMob processes personal data for personalised ads on
+      Analytics and the measurement of our own advertising on iPhone and iPad (section 4.4) are based on your
+      <strong>consent</strong>, given in the consent form (section 6.1); without it, analytics does not start. Google
+      AdMob processes personal data for personalised ads on
       the basis of your <strong>consent</strong> (section 6.1), and for non-personalised ads, ad measurement and
       fraud prevention on the basis of <strong>legitimate interests</strong> (or consent, where required).
     </p>
@@ -450,7 +488,7 @@
         settings, without affecting earlier processing.</li>
     </ul>
     <p>
-      Because we do not collect or store personal data, most of these rights are exercised directly with Google,
+      Because we do not keep personal data on servers of our own and cannot tell which analytics records belong to you, most of these rights are exercised directly with Google,
       for example at <a href="https://myaccount.google.com" target="_blank" rel="noopener">myaccount.google.com</a>.
       For any request about Load Shedding, email
       <a href="mailto:gerald30.munyoro@gmail.com">gerald30.munyoro@gmail.com</a>; we reply within
@@ -468,14 +506,14 @@
       <li><strong>Correct</strong> inaccurate personal information;</li>
       <li><strong>Opt out of sale, sharing or targeted advertising:</strong> we do <strong>not</strong> sell personal
         information. Where Google's advertising may count as “sharing” or “targeted advertising”, you can opt out
-        with the consent form or the privacy button (where shown), “Ask App Not to Track” on iPhone and iPad, or
-        your device's ad settings (section 6.2);</li>
+        with the consent form or the privacy button (where shown), “Ask App Not to Track” on iPhone and iPad, or your device's ad settings (section 6.2). These choices do not switch off the analytics described in
+        section 4.4; deleting the app does;</li>
       <li><strong>Non-discrimination:</strong> we will not treat you differently for using these rights.</li>
     </ul>
     <p>
-      In the past 12 months, the categories of personal information collected through the app (by Google AdMob,
-      section 4.3) were: identifiers (advertising identifiers), internet or network activity (ad interactions) and
-      approximate location. We do not use or disclose sensitive personal information. To make a request, email
+      In the past 12 months, the categories of personal information collected through the app (by Google AdMob and, on
+      iPhone and iPad, Google Analytics for Firebase, sections 4.3 and 4.4) were: identifiers (advertising, vendor and
+      installation identifiers), internet or network activity (app use and ad interactions) and approximate location. We do not use or disclose sensitive personal information. To make a request, email
       <a href="mailto:gerald30.munyoro@gmail.com">gerald30.munyoro@gmail.com</a>.
     </p>
 
@@ -488,7 +526,7 @@
     </p>
     <p>
       Players in other countries, such as Brazil (LGPD) and Canada (PIPEDA), may have similar rights under local
-      law. Because we hold no personal information about you, these requests are usually handled by Google, but
+      law. Because we have no accounts and cannot tell which records belong to you, these requests are usually handled by Google, but
       you are welcome to contact us and we will help where we can.
     </p>
 
@@ -506,8 +544,7 @@
     <p>
       Load Shedding is <strong>not directed at children under 13</strong>, and we do not knowingly collect personal
       information from children under 13 (or the equivalent minimum age in your country). In line with the US
-      Children's Online Privacy Protection Act (COPPA) and similar laws, the app itself collects no personal
-      information from anyone, and ads are limited to content suitable for a general audience. Google's policies do
+      Children's Online Privacy Protection Act (COPPA) and similar laws, the app does not ask anyone for their name or contact details, and ads are limited to content suitable for a general audience. Google's policies do
       not allow personalised ads to be shown to users known to be under the age of consent in their country.
     </p>
     <p>
@@ -524,9 +561,9 @@
       means you accept the updated policy.
     </p>
     <div class="note">
-      This version (16 December 2026) adds the iPhone and iPad version of Load Shedding and Apple's tracking
-      prompt, describes the bonus chest, the “Remove Ads” purchase on Android and the full-screen ads, which now
-      appear only between levels.
+      This version (27 December 2026) adds Google Analytics for Firebase in the iPhone and iPad version, from version 1.0.9
+      (section 4.4), describes the daily reminder on iPhone and iPad (section 4.5), and makes clear that only the
+      Android version shows a banner ad.
     </div>
 
     <h2 id="contact">21. Contact us</h2>
